@@ -501,7 +501,7 @@ a{
   }
 
   .footer-four .footer-menu ul li a {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -781,7 +781,7 @@ a{
 .topPlaces .placeDesc {
   margin: 0;
   color: #5b7183;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 400;
   line-height: 1.8;
 }
@@ -1128,7 +1128,7 @@ a{
 .services-section .service-content p {
   margin: 0;
   color: #435e73;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 450;
   line-height: 1.85;
   overflow-wrap: anywhere;

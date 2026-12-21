@@ -265,6 +265,86 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./FooterScroll.css";
 
+
+
+const cityLinks = [
+  ["Pune", "/pune-taxi-service"],
+  ["Mumbai", "/pune-to-mumbai-cabs"],
+  ["Pimpri Chinchwad", "/cab-service-in-pimpri-chinchwad"],
+  ["Navi Mumbai", "/cab-service-in-navi-mumbai"],
+  ["Thane", "/pune-to-thane-cab"],
+  ["Goa", "/pune-to-goa-cab-service"],
+  ["Lonavala", "/pune-to-lonavala-cab"],
+  ["Mahabaleshwar", "/pune-to-mahabaleshwar-cab"],
+  ["Matheran", "/pune-to-matheran-cabs"],
+  ["Panchgani", "/pune-to-panchgani-cabs"],
+  ["Shirdi", "/pune-to-shirdi-cab"],
+  ["Nashik", "/pune-to-nashik-cab-service"],
+  ["Kolhapur", "/pune-to-kolhapur-cab-service"],
+  ["Alibaug", "/pune-to-alibaug-cab"],
+  ["Aurangabad", "/pune-to-aurangabad-cab-service"],
+  ["Sambhajinagar", "/pune-to-sambhajinagar-cab"],
+  ["Bhimashankar", "/pune-to-bhimashankar-cab"],
+  ["Akkalkot", "/pune-to-akkalkot-cabs"],
+  ["Pandharpur", "/pune-to-pandharpur-cab"],
+  ["Grishneshwar", "/pune-to-grishneshwar-jyotirlinga-cab"],
+  ["Shrivardhan", "/pune-to-shrivardhan-cab"],
+  ["Jyotiba", "/pune-to-jyotiba-cab"],
+  ["Ayodhya", "/pune-to-ayodhya-tour-package"],
+  ["Hyderabad", "/pune-to-hyderabad-cab"],
+  ["Ujjain", "/pune-to-ujjain-cab"],
+  ["Bangalore", "/pune-to-bangalore-cab"],
+  ["Nagpur", "/pune-to-nagpur-cab"],
+  ["Ahmednagar", "/pune-to-ahmednagar-cab"],
+  ["Latur", "/pune-to-latur-cab"],
+  ["Satara", "/pune-to-satara-cab"],
+  ["Sangli", "/pune-to-sangli-cab"],
+  ["Solapur", "/pune-to-solapur-cab"],
+  ["Dhule", "/pune-to-dhule-cab"],
+  ["Jalna", "/pune-to-jalna-cab"],
+  ["Indore", "/pune-to-indore-cab"],
+  ["Jalgaon", "/pune-to-jalgaon-cab-service"],
+  ["Panvel", "/pune-to-panvel-cabs"],
+  ["Nanded", "/pune-to-nanded-cab-service"],
+  ["Surat", "/pune-to-surat-cab"],
+  ["Ahmedabad", "/pune-to-ahmedabad-cab"],
+  ["Igatpuri", "/pune-to-igatpuri-taxi"],
+  ["Tamhini Ghat", "/pune-to-tamhini-ghat-cab"],
+  ["Trimbakeshwar", "/pune-to-trimbakeshwar-cab-service"],
+  ["Ashtavinayak", "/pune-to-ashtavinayak-darshan-cab"],
+  ["Jejuri", "/pune-to-jejuri-cab-service"],
+  ["Aundha Nagnath", "/pune-to-aundha-nagnath-cab"],
+  ["Konkan", "/pune-to-konkan-darshan-cab"],
+  ["Hinjewadi", "/hinjewadi-cab-service"],
+  ["Kharadi", "/cab-service-in-kharadi"],
+  ["Wagholi", "/cab-service-in-wagholi"],
+  ["Mundhwa", "/cab-service-in-mundhwa"],
+  ["Kalyani Nagar", "/cab-service-in-kalyani-nagar"],
+  ["Kothrud", "/cab-service-in-kothrud"],
+  ["Ravet", "/cab-service-in-ravet-pune"],
+  ["Pune Airport", "/pune-airport-cab"],
+  ["Mumbai Airport", "/mumbai-airport-cab-service"],
+  ["Navi Mumbai Airport", "/navi-mumbai-airport-cab"],
+  ["Pune Railway Station", "/pune-railway-station-cab-service"],
+  ["Gujarat", "/pune-to-gujarat-cab-service"],
+  ["Rajasthan", "/pune-to-rajasthan-cab"],
+  ["Telangana", "/pune-to-telangana-cab"],
+  ["Vidarbha", "/pune-to-vidarbha-cab-service"],
+];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const serviceColumns = [
   [
     ["Pune to Mumbai Airport Cab", "/pune-to-mumbai-airport-cab"],
@@ -401,6 +481,56 @@ const Footer = () => {
   return (
     <footer className="footer footer-four pt-4 m-0 p-0">
 
+
+<section className="vc-destination-section">
+  <div className="container">
+
+    <div className="vc-destination-header">
+
+      <span className="vc-destination-subtitle">
+        EXPLORE MORE • TRAVEL BETTER
+      </span>
+
+      <h2>
+        Connecting Pune to <span>Every Destination</span>
+      </h2>
+
+      <p>
+        Explore popular cities, pilgrimage destinations,
+        airport transfers and local travel destinations
+        with Virendra Cabs.
+      </p>
+
+    </div>
+
+    <nav
+      className="vc-destination-grid"
+      aria-label="City Wise Cab Services"
+    >
+      {cityLinks.map(([city, path], index) => (
+        <Link
+          to={path}
+          key={path}
+          className={`vc-destination-card vc-theme-${index % 3}`}
+          title={`Cab Service for ${city}`}
+        >
+          <span className="vc-destination-icon">
+            <i
+              className="fas fa-map-marker-alt"
+              aria-hidden="true"
+            ></i>
+          </span>
+
+          <span className="vc-destination-name">
+            {city}
+          </span>
+        </Link>
+      ))}
+    </nav>
+
+  </div>
+</section>
+
       {/* Footer Top */}
       <div className="footer-top aos" data-aos="fade-up">
         <div className="container m0 p-0">
@@ -464,16 +594,8 @@ const Footer = () => {
                 </div>
 
                 {/* Google Map */}
-                <iframe
-                  title="Virendra Cabs Location"
-                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1876.062957050103!2d73.77314913130665!3d18.597322609686465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDM1JzUwLjQiTiA3M8KwNDYnMjkuNCJF!5e1!3m2!1sen!2sin!4v1793275272067!5m2!1sen!2sin"
-                  width="100%"
-                  height="250"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                ></iframe>
+              
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3872239.0425137025!2d69.16056238749997!3d18.597313099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df4555d0d7c839d%3A0xbbcd81a08be7a3f!2sVirendra%20Cabs!5e0!3m2!1sen!2sin!4v1797860687299!5m2!1sen!2sin" width="600" height="250"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
                 {/* Social Media */}
                 <ul className="d-flex gap-3 mt-3 p-0 list-unstyled">

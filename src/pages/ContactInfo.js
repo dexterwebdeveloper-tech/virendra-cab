@@ -214,10 +214,8 @@ const ContactInfo = () => {
           </div>
 
           <div className="vcontact-map-frame">
-         <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1876.062957050103!2d73.77314913130665!3d18.597322609686465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDM1JzUwLjQiTiA3M8KwNDYnMjkuNCJF!5e1!3m2!1sen!2sin!4v1793275272067!5m2!1sen!2sin" width="100%"
-            height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-         
-         
+
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3872239.0425137025!2d69.16056238749997!3d18.597313099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df4555d0d7c839d%3A0xbbcd81a08be7a3f!2sVirendra%20Cabs!5e0!3m2!1sen!2sin!4v1797860687299!5m2!1sen!2sin" width="600" height="450"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
          
            
           </div>

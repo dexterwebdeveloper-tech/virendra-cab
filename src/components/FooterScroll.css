@@ -159,3 +159,253 @@
     max-height: 350px;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+.vc-destination-section {
+  position: relative;
+  padding: 5px 15px;
+  background: linear-gradient(
+    135deg,
+    #eaf5ff 0%,
+    #f8fbff 45%,
+    #fff3e7 100%
+  );
+  border-top: 4px solid #087fb5;
+  border-bottom: 4px solid #f58220;
+  overflow: hidden;
+}
+
+.vc-destination-section .container {
+  max-width: 1440px;
+  position: relative;
+  z-index: 1;
+}
+
+.vc-destination-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vc-destination-subtitle {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  color: #d9690b;
+  margin-bottom: 14px;
+}
+
+.vc-destination-header h2 {
+  font-size: clamp(27px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.25;
+  color: #092d48;
+  margin: 0 0 14px;
+}
+
+.vc-destination-header h2 span {
+  color: #ed791b;
+}
+
+.vc-destination-header p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #526779;
+}
+
+.vc-destination-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.vc-destination-card {
+  --vc-accent: #086b9e;
+  --vc-bg: #e9f4ff;
+  --vc-border: #c9dfee;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 9px 15px 9px 9px;
+  min-height: 53px;
+  background: var(--vc-bg);
+  border: 1px solid var(--vc-border);
+  border-bottom: 3px solid var(--vc-accent);
+  border-radius: 11px;
+  color: #092d48 !important;
+  text-decoration: none !important;
+  box-shadow: 0 3px 8px rgba(9, 45, 72, 0.05);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.vc-destination-card.vc-theme-0 {
+  --vc-accent: #087eae;
+  --vc-bg: #e6f3ff;
+  --vc-border: #c3ddec;
+}
+
+.vc-destination-card.vc-theme-1 {
+  --vc-accent: #e87518;
+  --vc-bg: #fff0e3;
+  --vc-border: #f4d5bb;
+}
+
+.vc-destination-card.vc-theme-2 {
+  --vc-accent: #0a3554;
+  --vc-bg: #e9eef6;
+  --vc-border: #cbd7e5;
+}
+
+.vc-destination-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  min-width: 35px;
+  border-radius: 8px;
+  background: var(--vc-accent);
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.vc-destination-icon i {
+  font-size: 16px;
+  color: inherit !important;
+  margin: 0 !important;
+}
+
+.vc-destination-name {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: inherit;
+}
+
+.vc-destination-card:hover {
+  transform: translateY(-4px);
+  background: var(--vc-accent);
+  color: #ffffff !important;
+  box-shadow: 0 8px 18px rgba(9, 45, 72, 0.15);
+}
+
+.vc-destination-card:hover .vc-destination-icon {
+  background: #ffffff;
+  color: var(--vc-accent);
+}
+
+.vc-destination-card:focus-visible {
+  outline: 3px solid #f58220;
+  outline-offset: 4px;
+}
+
+@media (max-width: 991px) {
+  .vc-destination-section {
+    padding: 35px 12px;
+  }
+
+  .vc-destination-grid {
+    gap: 10px;
+  }
+
+  .vc-destination-card {
+    padding: 8px 12px 8px 8px;
+    min-height: 48px;
+  }
+
+  .vc-destination-name {
+    font-size: 13px;
+  }
+
+  .vc-destination-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+}
+
+@media (max-width: 575px) {
+  .vc-destination-section {
+    padding: 28px 5px;
+  }
+
+  .vc-destination-header {
+    margin-bottom: 22px;
+  }
+
+  .vc-destination-subtitle {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .vc-destination-header h2 {
+    font-size: 26px;
+  }
+
+  .vc-destination-header p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .vc-destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .vc-destination-card {
+    width: 100%;
+    min-height: 46px;
+    padding: 7px;
+    gap: 7px;
+    border-radius: 8px;
+  }
+
+  .vc-destination-icon {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 6px;
+  }
+
+  .vc-destination-icon i {
+    font-size: 13px;
+  }
+
+  .vc-destination-name {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vc-destination-card,
+  .vc-destination-icon {
+    transition: none;
+  }
+
+  .vc-destination-card:hover {
+    transform: none;
+  }
+}
