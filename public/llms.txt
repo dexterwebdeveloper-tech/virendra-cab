@@ -1,0 +1,37 @@
+
+# Virendra Cabs
+
+> Virendra Cabs provides reliable cab and taxi booking services for local, airport and outstation travel. Visit our website to learn about our services, business and booking options.
+
+## Official Website
+
+- [Home](https://virendracabs.com/)
+
+## About Virendra Cabs
+
+- [About Us](https://virendracabs.com/about-us/)
+- [Contact Us](https://virendracabs.com/contact-us/)
+
+## Cab Services
+
+- [Our Cab Services](https://virendracabs.com/)
+
+## Booking and Customer Support
+
+- [Contact and Booking Enquiries](https://virendracabs.com/contact-us/)
+
+## Legal Information
+
+- [Terms and Conditions](https://virendracabs.com/terms-and-conditions/)
+- [Privacy Policy](https://virendracabs.com/privacy-policy/)
+- [Cancellation Policy](https://virendracabs.com/cancellation-policy/)
+
+
+
+# AI-readable resource discovery
+
+<IfModule mod_headers.c>
+    Header always set Link "<https://virendracabs.com/llms.txt>; rel=\"describedby\"" "expr=%{REQUEST_URI} == '/'"
+
+    Header always add Link "</>; rel=\"alternate\"; type=\"text/markdown\"" "expr=%{REQUEST_URI} == '/'"
+</IfModule>

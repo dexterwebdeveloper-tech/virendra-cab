@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": { "name": "virendracabs", "version": "1.0.0" },
+  "transport": { "type": "streamable-http", "endpoint": "https://YOUR-REAL-SERVER/mcp" },
+  "capabilities": { "tools": {} }
+}

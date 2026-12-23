@@ -144,6 +144,7 @@ import Cabserviceforofficepickup from './pages/Cab Service for Office Pickup and
 import Govermentofficecabservice from './pages/Government Office Cab Service in Pune';
 import Pmcemployeetransporttaion from './pages/PMC Employee Transportation Services in Pune';
 import Employeetransportation from './pages/Employee Transportation Services in Pune';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -152,6 +153,7 @@ function App() {
       <ScrollToTop />
 <Header />
       <Routes>
+        <Route path="*" element={<NotFound />} />
         <Route path="/" element={<HeroSection />} />
         <Route path="/about-us" element={<AboutSection />} />
         <Route path="/term-condition" element={<TermsConditions />} />

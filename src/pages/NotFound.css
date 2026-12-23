@@ -1,0 +1,355 @@
+.nt404-section {
+  --nt-navy: #0b1e3d;
+  --nt-orange: #f56620;
+  --nt-yellow: #ffb703;
+  --nt-white: #ffffff;
+
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 45px 20px 160px;
+  background: linear-gradient(
+    135deg,
+    #07152b 0%,
+    #0b1e3d 50%,
+    #193b64 100%
+  );
+  font-family: "Poppins", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.nt404-section * {
+  box-sizing: border-box;
+}
+
+.nt404-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+  text-align: center;
+}
+
+.nt404-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 8px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.nt404-logo img {
+  display: block;
+  width: 135px;
+  height: auto;
+  object-fit: contain;
+}
+
+.nt404-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: fit-content;
+  margin: 0 auto 15px;
+  padding: 9px 18px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 183, 3, 0.35);
+  background: rgba(255, 183, 3, 0.08);
+  color: #ffcf60;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.nt404-dot {
+  width: 8px;
+  height: 8px;
+  background: #ffb703;
+  border-radius: 50%;
+  animation: nt404-pulse 1.8s infinite;
+}
+
+.nt404-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: clamp(100px, 17vw, 190px);
+  line-height: 1;
+  font-weight: 900;
+  color: #ffb703;
+}
+
+.nt404-number > span:not(.nt404-zero) {
+  background: linear-gradient(
+    180deg,
+    #ffb703,
+    #f56620
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nt404-zero {
+  display: flex;
+  width: 0.78em;
+  color: #ffb703;
+  animation: nt404-float 3s ease-in-out infinite;
+}
+
+.nt404-zero svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nt404-line {
+  width: 100px;
+  height: 4px;
+  border-radius: 10px;
+  margin: 18px auto 25px;
+  background: linear-gradient(
+    90deg,
+    #f56620,
+    #ffb703
+  );
+}
+
+.nt404-container h1 {
+  color: #ffffff;
+  font-size: clamp(25px, 4vw, 38px);
+  line-height: 1.3;
+  font-weight: 800;
+  margin: 0 0 18px;
+}
+
+.nt404-description {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  color: #c6d3e4;
+  font-size: 15px;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+.nt404-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nt404-home-btn,
+.nt404-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 175px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nt404-home-btn {
+  background: linear-gradient(
+    135deg,
+    #f56620,
+    #ffb703
+  );
+  color: #0b1e3d;
+  border: 1px solid transparent;
+  box-shadow: 0 8px 25px rgba(245, 102, 32, 0.3);
+}
+
+.nt404-home-btn:hover {
+  color: #0b1e3d;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(245, 102, 32, 0.45);
+}
+
+.nt404-back-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+.nt404-back-btn:hover {
+  border-color: #ffb703;
+  color: #ffb703;
+  background: rgba(255, 183, 3, 0.08);
+  transform: translateY(-4px);
+}
+
+.nt404-home-btn:focus-visible,
+.nt404-back-btn:focus-visible,
+.nt404-logo a:focus-visible {
+  outline: 3px solid #ffb703;
+  outline-offset: 5px;
+}
+
+.nt404-services {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+  color: #c6d3e4;
+  font-size: 12px;
+}
+
+.nt404-separator {
+  width: 5px;
+  height: 5px;
+  background: #f56620;
+  border-radius: 50%;
+}
+
+.nt404-tagline {
+  color: #ffb703;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin: 20px 0 0;
+}
+
+.nt404-circle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.nt404-circle-one {
+  width: 450px;
+  height: 450px;
+  top: -180px;
+  right: -120px;
+  background: rgba(255, 183, 3, 0.04);
+  border: 1px solid rgba(255, 183, 3, 0.1);
+}
+
+.nt404-circle-two {
+  width: 380px;
+  height: 380px;
+  bottom: -100px;
+  left: -140px;
+  background: rgba(245, 102, 32, 0.05);
+  border: 1px solid rgba(245, 102, 32, 0.1);
+}
+
+.nt404-road {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  pointer-events: none;
+}
+
+.nt404-road svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes nt404-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes nt404-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 183, 3, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px rgba(255, 183, 3, 0);
+  }
+}
+
+@media (max-width: 767px) {
+  .nt404-section {
+    padding: 35px 18px 110px;
+  }
+
+  .nt404-logo img {
+    width: 110px;
+  }
+
+  .nt404-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .nt404-road {
+    height: 90px;
+  }
+
+  .nt404-services {
+    font-size: 11px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nt404-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nt404-home-btn,
+  .nt404-back-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .nt404-number {
+    gap: 3px;
+  }
+
+  .nt404-badge {
+    font-size: 10px;
+  }
+
+  .nt404-tagline {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nt404-zero,
+  .nt404-dot {
+    animation: none;
+  }
+
+  .nt404-home-btn,
+  .nt404-back-btn {
+    transition: none;
+  }
+}
